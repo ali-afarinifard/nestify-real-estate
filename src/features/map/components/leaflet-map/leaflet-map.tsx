@@ -202,7 +202,7 @@ export default function LeafletMap({
       const zoomStyle = document.createElement("style");
       zoomStyle.textContent = `
       .leaflet-bottom.leaflet-right .leaflet-control-zoom {
-        margin-bottom: ${isMobile ? "100px" : "10px"} !important;
+        margin-bottom: ${isMobile ? "100px" : "60px"} !important;
       }
     `;
       containerRef.current.appendChild(zoomStyle);

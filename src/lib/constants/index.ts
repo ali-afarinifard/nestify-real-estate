@@ -1,11 +1,29 @@
-import { PropertyType, ListingType } from "@/types";
+import { PropertyType, ListingType, ILocalizedString } from "@/types";
 
-export const CITIES = [
-  { value: "amsterdam", label: "Amsterdam", lat: 52.3676, lng: 4.9041 },
-  { value: "rotterdam", label: "Rotterdam", lat: 51.9225, lng: 4.4792 },
-  { value: "the-hague", label: "The Hague", lat: 52.0705, lng: 4.3007 },
-  { value: "utrecht", label: "Utrecht", lat: 52.0907, lng: 5.1214 },
-  { value: "eindhoven", label: "Eindhoven", lat: 51.4416, lng: 5.4697 },
+export const CITIES: {
+  value: string;
+  label: ILocalizedString;
+  lat: number;
+  lng: number;
+}[] = [
+  {
+    value: "تهران",
+    label: { fa: "تهران", en: "Tehran" },
+    lat: 35.6892,
+    lng: 51.389,
+  },
+  {
+    value: "اصفهان",
+    label: { fa: "اصفهان", en: "Isfahan" },
+    lat: 32.6546,
+    lng: 51.668,
+  },
+  {
+    value: "شیراز",
+    label: { fa: "شیراز", en: "Shiraz" },
+    lat: 29.6312,
+    lng: 52.5318,
+  },
 ];
 
 export const PROPERTY_TYPES: {

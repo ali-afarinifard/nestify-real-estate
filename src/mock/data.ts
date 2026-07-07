@@ -73,7 +73,7 @@ const PROPERTY_IMAGES: Record<string, string[]> = {
   ],
 };
 
-// ─── Locations 
+// ─── Locations
 // Bilingual now — district/city are LocalizedString so the UI can show
 // the English name when the active language is "en".
 
@@ -344,7 +344,7 @@ function buildDescription(
   };
 }
 
-// ─── Address data 
+// ─── Address data
 
 interface IStreetEntry {
   fa: string;
@@ -403,7 +403,7 @@ function buildAddress(streetIndex: number, plot: number): ILocalizedString {
   };
 }
 
-// ─── Generator 
+// ─── Generator
 
 function generateProperty(index: number): IProperty {
   const type = pick(TYPES, index);

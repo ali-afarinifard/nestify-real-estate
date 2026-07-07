@@ -1,5 +1,6 @@
 "use client";
 
+import { useMemo } from "react";
 import { Box, Typography, FormControl, Select, MenuItem } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import { CITIES } from "@/lib/constants";
@@ -11,7 +12,17 @@ interface IFilterCitySelectProps {
 }
 
 export function FilterCitySelect({ value, onChange }: IFilterCitySelectProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isFa = i18n.language === "fa";
+  
+  const cityOptions = useMemo(
+    () =>
+      CITIES.map((c) => ({
+        value: c.value,
+        label: isFa ? c.label.fa : (c.label.en ?? c.label.fa),
+      })),
+    [isFa],
+  );
 
   return (
     <Box>
@@ -34,7 +45,7 @@ export function FilterCitySelect({ value, onChange }: IFilterCitySelectProps) {
           <MenuItem value="">
             <em>{t("filters.allCities")}</em>
           </MenuItem>
-          {CITIES.map((c) => (
+          {cityOptions.map((c) => (
             <MenuItem key={c.value} value={c.value}>
               {c.label}
             </MenuItem>
