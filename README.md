@@ -1,5 +1,7 @@
 ## 📌 Overview
 
+🔗 **[Live Demo](https://iranian-amlak-real-estate.vercel.app)**
+
 Iranian Amlak is a full-featured real estate listing platform for the Iranian property market, supporting both English and Persian (فارسی) with full RTL layout. The project is architected as if it were a real production system — with a mock API layer that a backend team could drop-in replace.
 
 **Key goals this project demonstrates:**
@@ -13,7 +15,7 @@ Iranian Amlak is a full-featured real estate listing platform for the Iranian pr
 ## Feature Highlights
 
 ### Interactive Map View
-Full Leaflet.js integration with MarkerCluster, custom price-tag markers, dark/light tile switching, hover cards, and a side panel for selected properties. Leaflet is loaded via dynamic import to prevent SSR crashes (browser-only APIs).
+Full Leaflet.js integration with custom price-tag markers, dark/light tile switching, hover cards, and a side panel for selected properties. Leaflet is loaded via dynamic import to prevent SSR crashes (browser-only APIs)
 
 ### Infinite Scroll + Virtual List
 The list view uses **TanStack Virtual** — only the visible rows are rendered in the DOM regardless of dataset size. Infinite scroll is driven by **IntersectionObserver** via a reusable `useLoadMore` hook.
@@ -110,7 +112,7 @@ A single query endpoint handles both initial load and "load more", with cache ke
 | State | **Redux Toolkit + RTK Query** | Unified server & client state |
 | UI | **Material UI v6** | Design system, dark mode, RTL |
 | Animation | **Framer Motion** | Page transitions, micro-interactions |
-| Map | **Leaflet + MarkerCluster** | Interactive property map |
+| Map | **Leaflet** | Interactive property map |
 | Mock API | **MSW v2** | Realistic REST simulation in-browser |
 | Validation | **Zod** | Schema-first, TypeScript inference |
 | Virtualization | **TanStack Virtual** | Large list performance |
@@ -232,8 +234,14 @@ Built as a **senior-level portfolio project** to demonstrate:
 
 ---
 
-<div align="center">
+## 👨‍💻 About the Developer
 
-Made with ❤️ for the Iranian real estate market
+Built and maintained by **[Ali Afarinifard]**, a Frontend Developer specializing in React/Next.js and scalable, type-safe UI architecture.
 
-</div>
+- 💼 LinkedIn: [linkedin.com/in/ali-afarinifard](https://www.linkedin.com/in/ali-afarinifard)
+- 💻 GitHub: [@ali-afarinifard](https://github.com/ali-afarinifard)
+- 📧 Email: a.afarinifard10@email.com
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
