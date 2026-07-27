@@ -238,9 +238,9 @@ Built as a **senior-level portfolio project** to demonstrate:
 
 Built and maintained by **[Ali Afarinifard]**, a Frontend Developer specializing in React/Next.js and scalable, type-safe UI architecture.
 
-- 💼 LinkedIn: [linkedin.com/in/ali-afarinifard](https://www.linkedin.com/in/ali-afarinifard)
-- 💻 GitHub: [@ali-afarinifard](https://github.com/ali-afarinifard)
-- 📧 Email: a.afarinifard10@email.com
+- LinkedIn: [linkedin.com/in/ali-afarinifard](https://www.linkedin.com/in/ali-afarinifard)
+- GitHub: [@ali-afarinifard](https://github.com/ali-afarinifard)
+- Email: a.afarinifard10@email.com
 
 ## License
 
