@@ -20,7 +20,6 @@
     "framer-motion": "^11.11.7",
     "i18next": "^23.16.2",
     "leaflet": "^1.9.4",
-    "leaflet.markercluster": "^1.5.3",
     "next": "14.2.15",
     "next-i18next": "^15.3.1",
     "nextjs-toploader": "^3.9.17",
@@ -33,7 +32,6 @@
   "devDependencies": {
     "@tanstack/react-virtual": "^3.10.8",
     "@types/leaflet": "^1.9.14",
-    "@types/leaflet.markercluster": "^1.5.4",
     "@types/node": "^22.7.5",
     "@types/react": "^18.3.11",
     "@types/react-dom": "^18.3.1",
