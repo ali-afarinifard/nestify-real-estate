@@ -242,6 +242,14 @@ Built and maintained by **[Ali Afarinifard]**, a Frontend Developer specializing
 - GitHub: [@ali-afarinifard](https://github.com/ali-afarinifard)
 - Email: a.afarinifard10@email.com
 
+---
+
+## 🚢 Deployment
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/ali-afarinifard/iranian-amlak-real-estate)
+
+---
+
 ## License
 
 This project is licensed under the [MIT License](./LICENSE).
